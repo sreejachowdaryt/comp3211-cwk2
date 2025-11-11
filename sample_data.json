@@ -1,0 +1,202 @@
+[
+  {
+    "SensorID": 1,
+    "RecordID": 1,
+    "Temperature": 16,
+    "Wind": 17,
+    "Humidity": 36,
+    "CO2": 1582
+  },
+  {
+    "SensorID": 1,
+    "RecordID": 2,
+    "Temperature": 9,
+    "Wind": 24,
+    "Humidity": 46,
+    "CO2": 1534
+  },
+  {
+    "SensorID": 1,
+    "RecordID": 3,
+    "Temperature": 17,
+    "Wind": 17,
+    "Humidity": 52,
+    "CO2": 693
+  },
+  {
+    "SensorID": 1,
+    "RecordID": 4,
+    "Temperature": 7,
+    "Wind": 21,
+    "Humidity": 50,
+    "CO2": 1528
+  },
+  {
+    "SensorID": 1,
+    "RecordID": 5,
+    "Temperature": 16,
+    "Wind": 12,
+    "Humidity": 48,
+    "CO2": 844
+  },
+  {
+    "SensorID": 2,
+    "RecordID": 1,
+    "Temperature": 9,
+    "Wind": 16,
+    "Humidity": 54,
+    "CO2": 1555
+  },
+  {
+    "SensorID": 2,
+    "RecordID": 2,
+    "Temperature": 8,
+    "Wind": 13,
+    "Humidity": 46,
+    "CO2": 1080
+  },
+  {
+    "SensorID": 2,
+    "RecordID": 3,
+    "Temperature": 13,
+    "Wind": 13,
+    "Humidity": 50,
+    "CO2": 1431
+  },
+  {
+    "SensorID": 2,
+    "RecordID": 4,
+    "Temperature": 16,
+    "Wind": 23,
+    "Humidity": 60,
+    "CO2": 1383
+  },
+  {
+    "SensorID": 2,
+    "RecordID": 5,
+    "Temperature": 12,
+    "Wind": 23,
+    "Humidity": 31,
+    "CO2": 942
+  },
+  {
+    "SensorID": 3,
+    "RecordID": 1,
+    "Temperature": 13,
+    "Wind": 19,
+    "Humidity": 35,
+    "CO2": 1225
+  },
+  {
+    "SensorID": 3,
+    "RecordID": 2,
+    "Temperature": 8,
+    "Wind": 12,
+    "Humidity": 52,
+    "CO2": 935
+  },
+  {
+    "SensorID": 3,
+    "RecordID": 3,
+    "Temperature": 16,
+    "Wind": 14,
+    "Humidity": 55,
+    "CO2": 926
+  },
+  {
+    "SensorID": 3,
+    "RecordID": 4,
+    "Temperature": 18,
+    "Wind": 21,
+    "Humidity": 41,
+    "CO2": 1477
+  },
+  {
+    "SensorID": 3,
+    "RecordID": 5,
+    "Temperature": 6,
+    "Wind": 22,
+    "Humidity": 51,
+    "CO2": 579
+  },
+  {
+    "SensorID": 4,
+    "RecordID": 1,
+    "Temperature": 18,
+    "Wind": 14,
+    "Humidity": 33,
+    "CO2": 1490
+  },
+  {
+    "SensorID": 4,
+    "RecordID": 2,
+    "Temperature": 6,
+    "Wind": 24,
+    "Humidity": 44,
+    "CO2": 1070
+  },
+  {
+    "SensorID": 4,
+    "RecordID": 3,
+    "Temperature": 10,
+    "Wind": 14,
+    "Humidity": 45,
+    "CO2": 1445
+  },
+  {
+    "SensorID": 4,
+    "RecordID": 4,
+    "Temperature": 9,
+    "Wind": 16,
+    "Humidity": 40,
+    "CO2": 893
+  },
+  {
+    "SensorID": 4,
+    "RecordID": 5,
+    "Temperature": 7,
+    "Wind": 15,
+    "Humidity": 41,
+    "CO2": 607
+  },
+  {
+    "SensorID": 5,
+    "RecordID": 1,
+    "Temperature": 14,
+    "Wind": 19,
+    "Humidity": 40,
+    "CO2": 1402
+  },
+  {
+    "SensorID": 5,
+    "RecordID": 2,
+    "Temperature": 16,
+    "Wind": 21,
+    "Humidity": 49,
+    "CO2": 1252
+  },
+  {
+    "SensorID": 5,
+    "RecordID": 3,
+    "Temperature": 13,
+    "Wind": 16,
+    "Humidity": 37,
+    "CO2": 1149
+  },
+  {
+    "SensorID": 5,
+    "RecordID": 4,
+    "Temperature": 16,
+    "Wind": 22,
+    "Humidity": 49,
+    "CO2": 1174
+  },
+  {
+    "SensorID": 5,
+    "RecordID": 5,
+    "Temperature": 11,
+    "Wind": 23,
+    "Humidity": 44,
+    "CO2": 1037
+  }
+]
